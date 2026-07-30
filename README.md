@@ -444,7 +444,7 @@ If you use this in research or production:
   title = {Production RAG System: Multi-Strategy Retrieval with Evaluation},
   author = {Artem Kazakov Kozlov},
   year = {2025},
-  url = {https://github.com/KazKozDev/production-rag}
+  url = {https://github.com/archithaj06/production-rag}
 }
 ```
 
